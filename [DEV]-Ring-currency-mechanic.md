@@ -1,6 +1,6 @@
-# Rings currency mechanics
+# Ring currency mechanic
 
-There is a rings currency in the game. The rings can be used for buying some boosts and etc.
+There is a ring currency in the game. The rings can be used for buying some boosts and etc.
 
 ![Rings GUI example. "We have 500001 rings."](https://user-images.githubusercontent.com/24319656/127307295-f399aafa-7587-48ee-84be-ad942bb1dc99.png)
 
