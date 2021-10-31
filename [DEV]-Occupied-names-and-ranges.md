@@ -1,4 +1,4 @@
-# Occupied names
+# Occupied names and ranges
 
 ## Description
 
@@ -35,3 +35,15 @@ Examples:
 ```
 
 Separate all entries with "===" lines.
+
+## Occupied event ID's
+
+Add occupied event ID's here.
+
+## Occupied variables
+
+Add occupied variables here.
+
+## Occupied flags
+
+Add occupied flags here.
