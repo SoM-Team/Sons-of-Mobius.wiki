@@ -1,8 +1,8 @@
-# Occupied names and ranges
+# Reserved names and ranges
 
 ## Description
 
-Sometimes you need to occupy a range of numbers for events or variable names.
+Sometimes you need to reserve a range of numbers for events or variable names.
 Leave them on this page. This will allow developers to avoid intersection of tokens.
 
 Examples:
