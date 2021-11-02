@@ -36,14 +36,14 @@ Examples:
 
 Separate all entries with "===" lines.
 
-## Occupied event ID's
+## Reserved event ID's
 
 Add occupied event ID's here.
 
-## Occupied variables
+## Reserved variables
 
 Add occupied variables here.
 
-## Occupied flags
+## Reserved flags
 
 Add occupied flags here.
