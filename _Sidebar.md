@@ -5,6 +5,6 @@
    1.2. Coding convention ([RU]([DEV-RU]-Конвенции-написания-кода))  
    1.3. National focus design documents style ([RU]([DEV-RU]-Оформление-диздока-с-фокусами))
 2. Common information  
-  2.1. [Occupied names and ranges]([DEV]-Occupied-names-and-ranges)  
+  2.1. [Reserved names and ranges]([DEV]-Reserved-names-and-ranges)  
 3. In-development features and mechanics  
   3.1. [Ring currency mechanic]([DEV]-Ring-currency-mechanic)  
