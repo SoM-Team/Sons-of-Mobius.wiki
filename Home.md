@@ -46,7 +46,7 @@ ways:
     [our Discord server](https://discord.gg/wWX6TerSUz)
     and write to 
     [#recruiting](https://discord.gg/hZ4TK2xy7P) 
-    channel or project maintaner @ChairmanPallasov.
+    channel or project maintaner @ChairmanPallasov#4370.
 - Join our [VK group](https://vk.com/sons_of_mobius) 
     and [write us](https://vk.com/im?sel=-179081644).
 
