@@ -12,7 +12,7 @@ Examples:
     Start: koa.300
     End: koa.399
     
-    Occupied by: Artyom Kushnaryov (sonikku42ru)
+    Reserved by: Artyom Kushnaryov (sonikku42ru)
     Used for: KOA events triggered by foreign policy focuses.
 ```
 
@@ -21,7 +21,7 @@ Examples:
     
     TAG.rings
     
-    Occupied for common use
+    Reserved for common use
     Used for: storing the number of country's rings.
 ```
 
@@ -30,20 +30,82 @@ Examples:
     
     KOA_Sally_Queen
     
-    Occupied for common use
-    Used for: Used for: indicating that Sally became Queen of Kingdom of Acorn.
+    Reserved for common use
+    Used for: indicating that Sally became Queen of Kingdom of Acorn.
 ```
 
 Separate all entries with "===" lines.
 
 ## Reserved event ID's
 
-Add occupied event ID's here.
+**Add occupied event ID's here.**
+
+    Start: koa.100
+    End: koa.199
+    
+    Occupied by: Artyom Kushnaryov (sonikku42ru)
+    Not for shared use
+    Used for: KOA events triggered by King Max, King Elias and Sally Acorn focuses (left side of focuses window).
+
+===
+
+    Start: koa.300
+    End: koa.399
+    
+    Occupied by: Artyom Kushnaryov (sonikku42ru)
+    Not for shared use
+    Used for: KOA events triggered by foreign policy focuses.
 
 ## Reserved variables
 
-Add occupied variables here.
+**Add occupied variables here**.
+
+### Available for any scopes
+
+    TAG.rings
+    
+    Occupied for common use
+    Used for: storing the number of country's rings.
+
+### Kingdom of Acorn (KOA) scope
+
+    KOA.nobles_influence
+
+    Occupied for common use
+    Used for: storing the nobles influence value which is used in "Nobles vs Populist"
+    mechanic.
+    Values range: 0 ... 100
+    Initial value: 50
+
+===
+
+    KOA.populist_influence
+
+    Occupied for common use
+    Used for: storing the populist influence value which is used in "Nobles vs Populist"
+    mechanic.
+    Values range: 0 ... 100
+    Initial value: 50
 
 ## Reserved flags
 
-Add occupied flags here.
+**Add occupied flags here.**
+
+    KOA_Sally_Queen
+    
+    Occupied for common use
+    Used for: indicating that Sally became Queen of Kingdom of Acorn.
+
+===
+
+    KOA_Elias_Despot_King
+    
+    Occupied for common use
+    Used for: indicating that Elias became despotic King of Kingdom of Acorn.
+
+===
+
+    KOA_Elias_Reformer_King
+    
+    Occupied for common use
+    Used for: indicating that Elias became democratic King of Kingdom of Acorn.
