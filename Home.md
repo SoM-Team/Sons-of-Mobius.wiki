@@ -40,13 +40,13 @@ If you are interested to join the project or
 help us any other way, you can contact us several
 ways:
 
-- Send your request using 
+- Submit your request using 
     [this form](https://docs.google.com/forms/d/e/1FAIpQLSf34obWOo4J873tMkh1qT5SfxdF5astMjKusowLIIDiwNQ02w/viewform?fbzx=-1431248020977510090).
 - Join our 
     [our Discord server](https://discord.gg/wWX6TerSUz)
     and write to 
     [#recruiting](https://discord.gg/hZ4TK2xy7P) 
-    channel or to project maintaner @ChairmanPallasov.
+    channel or project maintaner @ChairmanPallasov.
 - Join our [VK group](https://vk.com/sons_of_mobius) 
     and [write us](https://vk.com/im?sel=-179081644).
 
