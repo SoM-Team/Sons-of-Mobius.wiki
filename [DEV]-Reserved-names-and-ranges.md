@@ -87,6 +87,39 @@ Separate all entries with "===" lines.
     Values range: 0 ... 100
     Initial value: 50
 
+### Jackalstan (INF) scope
+
+    INF.INF_Ruby_Energy
+
+    Occupied for common use
+    Used for: storing value of Phantom Ruby energy
+    Values range: 0 ... 100
+    Initial value: 100 
+
+===
+
+    INF.INF_Ruby_Energy_refill
+
+    Occupied for common use
+    Used for: storing value of passive refilling of Phantom Ruby energy per day
+    Value: 5 (constant)
+
+===
+
+    INF.victim
+
+    Occupied by Nikita Kovrizhnykh (Valrael)
+    Used for: storing tag id of Phantom Ruby victim, in which civil war was provoked.
+    Value: TAG.id 
+
+===
+
+   INF.victim_rebels
+
+   Occupied by Nikita Kovrizhnykh (Valrael)
+   Used for: storing tag id of rebels in country, in which civil war was provoked by Phantom Ruby.
+   Value: TAG.id
+
 ## Reserved flags
 
 **Add occupied flags here.**
