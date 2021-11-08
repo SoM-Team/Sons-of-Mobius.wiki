@@ -56,6 +56,15 @@ Separate all entries with "===" lines.
     Not for shared use
     Used for: KOA events triggered by foreign policy focuses.
 
+===
+```
+Start: inf.200
+End: inf.207
+
+Occupied by: Nikita Kovrizhnykh (Valrael)
+Not for shared use
+Used for: INF events triggered by Infinite weakening enemies mechanic.
+```
 ## Reserved variables
 
 **Add occupied variables here**.
@@ -116,7 +125,7 @@ Separate all entries with "===" lines.
 
     INF.victim
 
-    Occupied by Nikita Kovrizhnykh (Valrael)
+    Occupied by: Nikita Kovrizhnykh (Valrael)
     Used for: storing tag id of Phantom Ruby victim, in which civil war was provoked.
     Value: TAG.id 
 
@@ -124,7 +133,7 @@ Separate all entries with "===" lines.
 ```
 INF.victim_rebels
 
-Occupied by Nikita Kovrizhnykh (Valrael)
+Occupied by: Nikita Kovrizhnykh (Valrael)
 Used for: storing tag id of rebels in country, in which civil war was provoked by Phantom Ruby.
 Value: TAG.id
 ```
