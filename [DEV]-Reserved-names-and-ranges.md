@@ -67,6 +67,14 @@ Separate all entries with "===" lines.
     Occupied for common use
     Used for: storing the number of country's rings.
 
+===
+
+    TAG.chaos
+
+    Occupied for common use
+    Used for: storing value of chaos in tag-target of Infinite's weakening enemies mechanics
+    Value: 0 ... 999
+
 ### Kingdom of Acorn (KOA) scope
 
     KOA.nobles_influence
