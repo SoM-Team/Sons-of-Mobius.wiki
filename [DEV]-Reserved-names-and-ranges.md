@@ -113,12 +113,14 @@ Separate all entries with "===" lines.
     Value: TAG.id 
 
 ===
+```
+INF.victim_rebels
 
-   INF.victim_rebels
-
-   Occupied by Nikita Kovrizhnykh (Valrael)
-   Used for: storing tag id of rebels in country, in which civil war was provoked by Phantom Ruby.
-   Value: TAG.id
+Occupied by Nikita Kovrizhnykh (Valrael)
+Used for: storing tag id of rebels in country, in which civil war was provoked by Phantom Ruby.
+Value: TAG.id
+```
+===
 
 ## Reserved flags
 
