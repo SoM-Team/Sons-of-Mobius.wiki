@@ -119,7 +119,7 @@ Used for: INF events triggered by Infinite weakening enemies mechanic.
 
     Occupied for common use
     Used for: storing value of passive refilling of Phantom Ruby energy per day
-    Value: 5 (constant)
+    Initial value: 5 (constant)
 
 ===
 
@@ -127,7 +127,7 @@ Used for: INF events triggered by Infinite weakening enemies mechanic.
 
     Occupied by: Nikita Kovrizhnykh (Valrael)
     Used for: storing tag id of Phantom Ruby victim, in which civil war was provoked.
-    Value: TAG.id 
+    Initial value: TAG.id 
 
 ===
 ```
@@ -135,9 +135,27 @@ INF.victim_rebels
 
 Occupied by: Nikita Kovrizhnykh (Valrael)
 Used for: storing tag id of rebels in country, in which civil war was provoked by Phantom Ruby.
-Value: TAG.id
+Initial value: TAG.id
 ```
-===
+
+### Eggman Empire (EGG) scope
+```
+EGG.DEL_#_Submission
+# - number from 1 to 4 that stands for one of the DEL countries.
+1 - Central DEL
+2 - Northamer DEL
+3 - Great Desert DEL
+4 - Desert Kingdom DEL
+
+Occupied for common use
+Used for: storing of DELs submission
+Values range: 0 ... 100
+Initial values:
+EGG.DEL_1_Submission = 84
+EGG.DEL_2_Submission = 56
+EGG.DEL_3_Submission = 41
+EGG.DEL_4_Submission = 63
+```
 
 ## Reserved flags
 
