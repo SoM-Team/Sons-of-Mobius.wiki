@@ -34,6 +34,16 @@ Examples:
     Used for: indicating that Sally became Queen of Kingdom of Acorn.
 ```
 
+```
+    Leader IDs
+
+    ID: 110
+    Name: Vladimir Acorn
+    Country: KOA
+    Type: Corps Commander
+
+```
+
 Separate all entries with "===" lines.
 
 ## Reserved event ID's
@@ -179,3 +189,52 @@ EGG.DEL_4_Submission = 63
     
     Occupied for common use
     Used for: indicating that Elias became democratic King of Kingdom of Acorn.
+
+## Reserved leader IDs
+
+**Add leader IDs here**.
+
+### Kingdom of Acorn scope
+
+```
+ID: 101
+Name: Armand d'Colette
+Country: KOA
+Type: Corps Commander
+```
+
+===
+
+```
+ID: 102
+Name: Sally Acorn
+Country: KOA
+Type: Corps Commander
+```
+
+===
+
+```
+ID: 103
+Name: Elias Acorn
+Country: KOA
+Type: Corps Commander
+```
+
+===
+
+```
+ID: 107
+Name: Amadeus Prower
+Country: KOA
+Type: Corps Commander
+```
+
+===
+
+```
+ID: 110
+Name: Vladimir Acorn
+Country: KOA
+Type: Corps Commander
+```
