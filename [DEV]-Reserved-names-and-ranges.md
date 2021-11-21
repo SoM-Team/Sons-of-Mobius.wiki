@@ -94,6 +94,30 @@ Used for: INF events triggered by Infinite weakening enemies mechanic.
     Used for: storing value of chaos in TAG-target of Infinite's weakening enemies mechanics
     Value: 0 ... 999
 
+===
+
+    TAG.legacy_of_roboticization_level
+
+    Occupied for indication the current level of
+    "Legacy of Deroboticization" focuses, which
+    allows us to swap ideas using meta-effects.
+    This variable represents the current level of
+    "Legacy of Deroboticiation" idea in the current
+    scope.
+    Values: 1 .. 4
+
+===
+
+    TAG.legacy_of_roboticization_level_new
+
+    Occupied for indication the current level of
+    "Legacy of Deroboticization" focuses, which
+    allows us to swap ideas using meta-effects.
+    This variable represents the new level of
+    "Legacy of Deroboticiation" idea that should
+    be set in the current scope.
+    Values: 1 .. 4
+
 ### Kingdom of Acorn (KOA) scope
 
     KOA.nobles_influence
