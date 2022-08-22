@@ -118,7 +118,22 @@ Used for: INF events triggered by Infinite weakening enemies mechanic.
     be set in the current scope.
     Values: 1 .. 4
 
+===
+
+**Trade embargo mechanics**
+
+    TAG.opinion_modifier_action
+    TAG.embargo_target
+    TAG.embargo_initiator
+
+    Occupied for switching trade embargo.
+    opinion_modifier_action: 0 - disable, 1 - enable
+    embargo_target: A tag of country on which trade embargo will be applied.
+    embargo_initiator: A tag of country that applies trade embargo.
+
 ### Kingdom of Acorn (KOA) scope
+
+**"Nobles vs populist" mechanics**
 
     KOA.nobles_influence
 
@@ -137,6 +152,34 @@ Used for: INF events triggered by Infinite weakening enemies mechanic.
     mechanic.
     Values range: 0 ... 100
     Initial value: 50
+
+===
+
+    KOA.KOA_new_populist_idea_level
+
+    Occupied for common use
+    Used for: switching populist ideas using KOA_Switch_Populist_Idea scripted effect.
+    Values range: 0 ... 10
+    Initial value: 0
+
+===
+
+    KOA.KOA_new_nobles_idea_level
+
+    Occupied for common use
+    Used for: switching nobles ideas using KOA_Switch_Nobles_Idea scripted effect.
+    Values range: 0 ... 10
+    Initial value: 0
+
+===
+
+**Some switchable ideas**
+
+    KOA.KOA_new_empire_idea_level
+    
+    Occupied for common use
+    Used for: switching New Empire ideas using KOA_Switch_Empire_Idea_Meta scripted effect.
+
 
 ### Jackalstan (INF) scope
 
